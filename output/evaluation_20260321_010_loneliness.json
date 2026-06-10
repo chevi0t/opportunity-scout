@@ -1,0 +1,75 @@
+{
+  "idea": "企業の従業員の孤独・孤立を可視化するプラットフォーム",
+  "original_idea": "リモート・ハイブリッドワークで薄まった人間関係をデータで捉え、AIがつながりの処方箋を提案。孤独による休職・離職コストを削減",
+  "final_idea": "同上（ピボット不成立）",
+  "final_verdict": "NO_GO",
+  "killed_at": "PHASE_1_FIT",
+  "kill_reason": "企業が孤独対策として予算を付ける段階にない。エンゲージメント文脈に載せるとWevox等と競合する既存市場。フリーランス向けは支払い意思が消える。マイナーピボット2点で却下、メジャーピボット改善なしで却下",
+  "pivot_count": 0,
+  "estimated_success_rate": "8-12%",
+  "protocol_version": "v3",
+  "narrative_score": "22/25",
+  "phases": [
+    {
+      "phase": "phase1_fit",
+      "verdict": "NO_GO",
+      "total_score": 37,
+      "max_score": 50,
+      "scores": [
+        {
+          "name": "顧客セグメント",
+          "score": 8,
+          "max": 10,
+          "reasoning": "IT/コンサル/金融の人事部門。300-3000人規模。健康経営銘柄志向",
+          "is_fatal": false
+        },
+        {
+          "name": "課題の深さ",
+          "score": 7,
+          "max": 10,
+          "reasoning": "孤独を経営課題として認識している企業がまだ少ない。啓蒙コストがかかる",
+          "is_fatal": false
+        },
+        {
+          "name": "10x改善",
+          "score": 7,
+          "max": 10,
+          "reasoning": "半年1回サーベイ→常時モニタリングは改善だが、孤独の可視化精度が未検証",
+          "is_fatal": false
+        },
+        {
+          "name": "MVP検証",
+          "score": 7,
+          "max": 10,
+          "reasoning": "Slack/TeamsのAPI上に構築可能。ただしコミュニケーション量とつながりの質は別",
+          "is_fatal": false
+        },
+        {
+          "name": "支払い意思",
+          "score": 8,
+          "max": 10,
+          "reasoning": "健康経営文脈で1人月3000-5000円投資。SaaS月額20-50万は許容範囲",
+          "is_fatal": false
+        }
+      ]
+    }
+  ],
+  "rejected_pivots": [
+    {
+      "type": "minor",
+      "proposal": "ネーミング変更。孤独対策→組織のつながり最適化",
+      "rejection_reason": "改善2点で却下条件に該当"
+    },
+    {
+      "type": "major",
+      "proposal": "企業従業員→フリーランス",
+      "rejection_reason": "課題の深さ+2だが支払い意思-2で改善±0"
+    }
+  ],
+  "key_lesson": "孤独は災害レジリエンスと同じ構造。社会課題は最大級だが誰が金を払うかが曖昧。企業向けに載せるとWevox等と競合",
+  "sources": [
+    "https://www.zaikei.co.jp/article/20260302/845285.html",
+    "https://kepple.co.jp/articles/568y85las",
+    "https://www.economyprism.com/2026/02/sleeponomics-unpacking-700b-sleep.html"
+  ]
+}

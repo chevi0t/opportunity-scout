@@ -1,0 +1,49 @@
+{
+  "idea": "中小企業の社長のAI分身（判断加速プラットフォーム）",
+  "original_idea": "社長の判断基準をAIに学習させ、日常の承認/判断をAIが代行。社長は戦略に集中",
+  "final_idea": "AIが報告を構造化し選択肢を整理→社長がスマホで3秒でYes/No。判断の代行ではなく加速。判断データ蓄積で事業承継のソフトランディングにも",
+  "final_verdict": "NO_GO",
+  "killed_at": "PHASE_4_GROWTH",
+  "kill_reason": "Sean Ellis 7点。判断加速は便利だが「ないと止まる」レベルではない。体験の質的変化が「ないと困る」に届かない",
+  "pivot_count": 1,
+  "estimated_success_rate": "15-20%",
+  "protocol_version": "v3",
+  "narrative_score": "UVP9 + Narrative9 + Timing9 = 27/30",
+  "generation_method": "マシンガンモード第3弾。並行評価で案4(AI理事長)は36/50で没、案14に集中",
+  "parallel_evaluation": {
+    "partner": "案4(マンション管理組合のAI理事長)",
+    "partner_result": "Phase 1で36/50。単価の低さが構造的問題で没",
+    "cross_pollination": "案4の事業承継文脈を案14に取り込み→Phase 3の社会的意義+1、資金調達力+1"
+  },
+  "phases": [
+    {
+      "phase": "phase1_fit_pivoted",
+      "verdict": "GO",
+      "total_score": 40,
+      "max_score": 50
+    },
+    {
+      "phase": "phase2_business",
+      "verdict": "GO",
+      "total_score": 49,
+      "max_score": 60
+    },
+    {
+      "phase": "phase3_feasibility",
+      "verdict": "CONDITIONAL_GO",
+      "total_score": 63,
+      "max_score": 80
+    },
+    {
+      "phase": "phase4_growth",
+      "verdict": "NO_GO",
+      "total_score": 30,
+      "max_score": 40
+    }
+  ],
+  "sources": [
+    "https://www.keihi.com/column/56671/",
+    "https://technode.global/2026/02/20/how-ceos-can-leverage-ai-agents-for-strategic-decision-making/",
+    "https://media.funaisoken.co.jp/column/aiaiai/"
+  ]
+}

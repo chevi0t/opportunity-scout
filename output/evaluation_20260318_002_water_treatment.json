@@ -1,0 +1,129 @@
+{
+  "idea": "水処理設備の遠隔監視ライト版",
+  "original_idea": "高額な中央監視ではなく、後付けセンサーと簡易ダッシュボードで、小規模水処理設備の異常予兆を通知する",
+  "final_idea": "水処理設備メーカーと提携し、メーカー公認の後付け遠隔監視サービスとして食品工場に展開。異常予兆AIが故障・水質悪化を事前検知し操業停止を防ぐ",
+  "final_verdict": "NO_GO",
+  "killed_at": "LIGHT_FS",
+  "kill_reason": "ハードウェア設置が必要なビジネスモデルのスケール速度が遅い。初期AI不在で差別化が効かない空白期が1-2年。設備メーカーが競合化するリスク。ターゲット母数の過大評価",
+  "pivot_count": 2,
+  "estimated_success_rate": "5-8%",
+  "protocol_version": "v2",
+  "research_notes": {
+    "competitors": {
+      "overseas": [
+        {"name": "KETOS", "funding": "$45-49M", "model": "HW+SaaS, $0 CAPEX + monthly fee", "note": "Accenture Ventures invested"},
+        {"name": "Sensaphone", "model": "Low-cost hardware, 4-8 sensor units", "note": "Small facility focused"},
+        {"name": "HiveLinx (IXOM)", "model": "IoT predictive maintenance"},
+        {"name": "Ecolab Water Quality IQ", "model": "Enterprise SaaS"}
+      ],
+      "domestic": [
+        {"name": "オプテックス", "model": "IoT水質監視センサー"},
+        {"name": "三菱ケミカル × SORACOM", "model": "排水処理IoT遠隔監視、既存設備改変なし"},
+        {"name": "アクティオ", "model": "IoT搭載濁水処理装置レンタル (2024年8月〜)"},
+        {"name": "シャープ WIZIoT", "model": "設備点検DX"}
+      ],
+      "failures": "水処理遠隔監視特化での明確な失敗事例は見つからず"
+    },
+    "market_size": {
+      "japan_water_treatment": "$94B (2023) → $149.6B (2032), CAGR 5.3%",
+      "japan_water_treatment_alt": "$106.5B (2024) → $247B (2033), CAGR 8.3%",
+      "global_water_treatment_systems": "$451.5B (2025) → $913.9B (2034), CAGR 8.15%",
+      "monitoring_segment_estimate": "国内100-300億円規模（推定）"
+    },
+    "regulation": {
+      "sensor_installation": "後付けセンサーに特化した許認可なし",
+      "iot_security": "IPA JC-STAR制度 (2025年3月〜)",
+      "water_quality": "水質汚濁防止法 — 監視する側は規制対象外",
+      "risk_level": "低い"
+    },
+    "labor_shortage": {
+      "2025_problem": "小規模事業者経営者245万人引退、127万人後継者不在",
+      "manufacturing_shortage": "2025年以降 労働者500万人以上不足見込み",
+      "maintenance_gap": "設備保全の専任者がいない中小工場は多数"
+    },
+    "technology": {
+      "low_cost_sensors": "実用性確認済み (PMC調査)",
+      "connectivity": "LoRa/LTE-M/SORACOM でコスト低減",
+      "precedent": "三菱ケミカルが既存設備改変なし+低コストを実証済み"
+    }
+  },
+  "phases": [
+    {
+      "phase": "cpf_v3",
+      "verdict": "GO",
+      "total_score": 34,
+      "max_score": 40,
+      "scores": [
+        {"name": "顧客セグメント明確性", "score": 9, "max": 10, "is_fatal": false},
+        {"name": "課題の深さ", "score": 9, "max": 10, "is_fatal": false},
+        {"name": "課題の検証可能性", "score": 8, "max": 10, "is_fatal": false},
+        {"name": "市場の存在", "score": 8, "max": 10, "is_fatal": false}
+      ]
+    },
+    {
+      "phase": "psf_v3",
+      "verdict": "GO",
+      "total_score": 33,
+      "max_score": 40,
+      "scores": [
+        {"name": "解決策の的確性", "score": 8, "max": 10, "is_fatal": false},
+        {"name": "10x改善", "score": 8, "max": 10, "is_fatal": false},
+        {"name": "MVP検証可能性", "score": 9, "max": 10, "is_fatal": false},
+        {"name": "支払い意思", "score": 8, "max": 10, "is_fatal": false}
+      ]
+    },
+    {
+      "phase": "lean_canvas_v3",
+      "verdict": "CONDITIONAL_GO",
+      "total_score": 39,
+      "max_score": 50,
+      "scores": [
+        {"name": "課題定義", "score": 9, "max": 10, "is_fatal": false},
+        {"name": "UVP", "score": 8, "max": 10, "is_fatal": false},
+        {"name": "収益モデル", "score": 7, "max": 10, "is_fatal": false},
+        {"name": "圧倒的優位性", "score": 7, "max": 10, "is_fatal": false},
+        {"name": "全体整合性", "score": 8, "max": 10, "is_fatal": false}
+      ]
+    },
+    {
+      "phase": "light_fs",
+      "verdict": "NO_GO",
+      "total_score": 30,
+      "max_score": 50,
+      "cross_validation": {
+        "vc": {"total": 35, "scores": {"市場性": 7, "収益構造": 7, "競合優位性": 6, "法規制": 8, "実行リソース": 7}},
+        "domain_expert": {"total": 33, "scores": {"市場性": 7, "収益構造": 6, "競合優位性": 6, "法規制": 8, "実行リソース": 6}},
+        "devils_advocate": {"total": 30, "scores": {"市場性": 6, "収益構造": 5, "競合優位性": 5, "法規制": 8, "実行リソース": 6}}
+      },
+      "final_scores_min": {"市場性": 6, "収益構造": 5, "競合優位性": 5, "法規制": 8, "実行リソース": 6}
+    }
+  ],
+  "pivot_history": [
+    {
+      "pivot_num": 1,
+      "trigger_phase": "lean_canvas",
+      "from": "汎用水処理設備向け後付けセンサー＋ダッシュボード",
+      "to": "食品工場特化 × 異常予兆AI × 操業停止リスク予防",
+      "reason": "UVPと圧倒的優位性が弱い"
+    },
+    {
+      "pivot_num": 2,
+      "trigger_phase": "lean_canvas_v2",
+      "from": "食品工場直販モデル",
+      "to": "水処理設備メーカー提携＋メーカー公認サービス",
+      "reason": "圧倒的優位性（モート）がまだ弱い"
+    }
+  ],
+  "sources": [
+    "https://ketos.co/",
+    "https://sensaphone.com/industries/water-wastewater-treatment/",
+    "https://www.optex.co.jp/solutions/turbidity-monitoring.html",
+    "https://iot-usecase.com/mitsubishichemical/",
+    "https://www.reportocean.co.jp/industry-reports/japan-water-and-wastewater-treatment-market",
+    "https://www.precedenceresearch.com/water-treatment-systems-market",
+    "https://www.ipa.go.jp/pressrelease/2024/press20240930.html",
+    "https://www.daiko-xtech.co.jp/daiko-plus/production-control/manufacturing-industry-labor-shortage/",
+    "https://jss1.jp/column/column_193/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10181703/"
+  ]
+}

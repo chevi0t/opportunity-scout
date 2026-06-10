@@ -1,0 +1,56 @@
+{
+  "idea": "建設業の手戻りコスト可視化SaaS",
+  "original_idea": "建設プロジェクトの手戻りコストをリアルタイムで可視化し、パターン分析から手戻りを予測・予防する",
+  "final_idea": "ANDPAD等の施工管理SaaSのアドオン型。既存の施工データから手戻りを自動推定・コスト算出。ESG/CO2削減文脈に接続",
+  "final_verdict": "NO_GO",
+  "killed_at": "PHASE_3_FEASIBILITY",
+  "kill_reason": "手戻りの定義標準化が未解決、ANDPAD依存リスク、ナラティブがコスト削減で止まり社会変革感が不足。62/64で2点差",
+  "pivot_count": 1,
+  "estimated_success_rate": "18-22%",
+  "protocol_version": "v3",
+  "narrative_score": "UVP9 + Narrative8 + Timing8 = 25/30",
+  "phases": [
+    {
+      "phase": "phase1_fit",
+      "verdict": "CONDITIONAL_GO",
+      "total_score": 39,
+      "max_score": 50
+    },
+    {
+      "phase": "phase2_business",
+      "verdict": "GO",
+      "total_score": 49,
+      "max_score": 60
+    },
+    {
+      "phase": "phase3_feasibility_pivoted",
+      "verdict": "NO_GO",
+      "total_score": 62,
+      "max_score": 80,
+      "cross_validation": {
+        "method": "weighted_average",
+        "vc": 67,
+        "domain_expert": 62,
+        "devils_advocate": 55
+      }
+    }
+  ],
+  "pivot_history": [
+    {
+      "pivot_num": 1,
+      "type": "minor",
+      "phase": "phase3",
+      "root_cause_summary": "手戻りの定義が標準化されておらず自前データ入力では基盤が作れない",
+      "change_before": "自前データ入力型SaaS",
+      "change_after": "ANDPAD等の施工管理SaaSのアドオン型+ESG/CO2文脈接続",
+      "result": "59->62 (+3)。技術実現性+1、売上予測+1、スケーラビリティ+1、社会的意義+1。ただし競合優位性-1(ANDPAD依存)"
+    }
+  ],
+  "connection_to_ai_craftsman": "AI熟練工の拡張として「シニアの結晶知で手戻りを予測するAI機能」に組み込む方向は有望",
+  "sources": [
+    "https://www.planradar.com/us/cost-of-rework-construction/",
+    "https://www.inspectmind.ai/resources/articles/true-cost-construction-rework/",
+    "https://visibuild.com/news/ai-tools-construction-quality/",
+    "https://www.autodesk.com/blogs/construction/2026-ai-trends-25-experts-share-insights/"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "idea": "士業のAIペアワーカー",
+  "final_verdict": "NO_GO",
+  "killed_at": "PHASE_1_FIT",
+  "kill_reason": "10x改善6点。既存ツール(弁護士ドットコムAI/freee税務AI)の延長に見える。士業のAIへのプライド抵抗",
+  "pivot_count": 0,
+  "estimated_success_rate": "5-8%",
+  "protocol_version": "v3",
+  "generation_method": "マシンガン第4弾",
+  "phases": [
+    {
+      "phase": "phase1_fit",
+      "verdict": "NO_GO",
+      "total_score": 34,
+      "max_score": 50
+    }
+  ]
+}

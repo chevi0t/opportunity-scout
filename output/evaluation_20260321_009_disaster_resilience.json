@@ -1,0 +1,63 @@
+{
+  "idea": "日本の災害レジリエンスノウハウを世界に輸出するAIプラットフォーム",
+  "original_idea": "地震・台風・洪水対策で世界最先端の日本のノウハウをAIでパッケージ化して気候変動に苦しむ世界に売る",
+  "final_idea": "同上（ピボットなし）",
+  "final_verdict": "NO_GO",
+  "killed_at": "PHASE_1_FIT",
+  "kill_reason": "顧客が具体的に存在しない。海外政府/自治体への営業はスタートアップには無理。MVP検証が致命的に困難(4点)。ピボット候補(保険/BCP)はビジネスにはなるがワクワクが消える",
+  "pivot_count": 0,
+  "estimated_success_rate": "3-5%",
+  "protocol_version": "v3",
+  "narrative_score": "24/25 (最高だがビジネスにならない)",
+  "phases": [
+    {
+      "phase": "phase1_fit",
+      "verdict": "NO_GO",
+      "total_score": 27,
+      "max_score": 50,
+      "scores": [
+        {
+          "name": "顧客セグメント明確性",
+          "score": 5,
+          "max": 10,
+          "reasoning": "顧客が定まらない。海外自治体/国際機関/多国籍企業のBCP/保険会社。具体的ペルソナ描けない",
+          "is_fatal": false
+        },
+        {
+          "name": "課題の深さ",
+          "score": 8,
+          "max": 10,
+          "reasoning": "気候変動災害は年々激化。人が死んでいる。T市場。ただし金を払う意思決定者が燃えているかは別",
+          "is_fatal": false
+        },
+        {
+          "name": "10x改善",
+          "score": 5,
+          "max": 10,
+          "reasoning": "日本のノウハウは優れているが、それを売るプラットフォームが10xかは別問題",
+          "is_fatal": false
+        },
+        {
+          "name": "MVP検証可能性",
+          "score": 4,
+          "max": 10,
+          "reasoning": "海外顧客へのアクセスなし。言語・商慣習の壁。国際機関との連携に年単位",
+          "is_fatal": true
+        },
+        {
+          "name": "支払い意思",
+          "score": 5,
+          "max": 10,
+          "reasoning": "途上国自治体は予算なし。先進国は自前。金を持っていて防災ノウハウを日本から買いたい主体が見当たらない",
+          "is_fatal": false
+        }
+      ]
+    }
+  ],
+  "key_lesson": "ナラティブ24/25でもビジネスにならないことがある。「ワクワク」と「ビジネス成立性」がトレードオフの典型例。夢想家の墓場ゾーン",
+  "sources": [
+    "https://www.mckinsey.com/capabilities/sustainability/our-insights/climate-resilience-technology-an-inflection-point-for-new-investment",
+    "https://www.japan.go.jp/kizuna/2025/03/next-gen_disaster_tech.html",
+    "https://www.weforum.org/stories/2025/07/technology-japan-disaster-preparedness/"
+  ]
+}

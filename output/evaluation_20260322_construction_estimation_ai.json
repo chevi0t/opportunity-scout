@@ -1,0 +1,19 @@
+{
+  "idea": "中小建設の積算AI",
+  "final_verdict": "NO_GO",
+  "killed_at": "PHASE_1_FIT",
+  "kill_reason": "38/50で2点差。ピボット(ベテラン暗黙知補完)は改善2点で却下。ただしAI熟練工(案7)の積算バーティカルとしては有望",
+  "pivot_count": 0,
+  "estimated_success_rate": "12-15%",
+  "protocol_version": "v3",
+  "generation_method": "マシンガン第4弾",
+  "connection_to_ai_craftsman": "AI熟練工の積算特化版として組み込む方向は有望。独立事業としてはPhase 1不通過だが、案7の拡張バーティカルとして記録",
+  "phases": [
+    {
+      "phase": "phase1_fit",
+      "verdict": "NO_GO",
+      "total_score": 38,
+      "max_score": 50
+    }
+  ]
+}

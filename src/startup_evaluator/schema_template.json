@@ -1,0 +1,164 @@
+{
+  "_comment": "Startup Killer v3 評価結果JSONスキーマテンプレート。全フィールドを埋めて保存すること。",
+
+  "idea": "アイデア名",
+  "original_idea": "最初のアイデア文",
+  "final_idea": "最終形（ピボット後）",
+  "final_verdict": "SURVIVED | NO_GO",
+  "killed_at": "没フェーズ名 or null",
+  "kill_reason": "没理由 or null",
+  "pivot_count": 0,
+  "estimated_success_rate": "X-Y%",
+  "protocol_version": "v3",
+  "narrative_score": "内訳込みのスコア",
+  "evaluated_at": "ISO8601日時",
+
+  "assumptions": {
+    "_comment": "この評価が依存する仮定の一覧。検証状況を明記。仮定が事実に変わるたびに更新する",
+    "items": [
+      {
+        "assumption": "仮定の内容",
+        "status": "unverified | verified | disproved",
+        "impact_if_wrong": "この仮定が崩れた場合の影響",
+        "how_to_verify": "検証方法",
+        "affects_phases": ["phase1", "phase3"]
+      }
+    ]
+  },
+
+  "research_notes": {
+    "_comment": "Phase 0のリサーチ結果。各データがどのPhaseのどの項目に影響したかを記録",
+    "competitors": {
+      "summary": "競合状況の要約",
+      "players": [
+        {"name": "競合名", "model": "ビジネスモデル", "funding": "調達額", "note": "備考"}
+      ],
+      "affects": [{"phase": "phase1", "item": "10x改善", "how": "この競合との比較で10xの根拠を算出"}]
+    },
+    "market": {
+      "summary": "市場規模の要約",
+      "data_points": ["データ1", "データ2"],
+      "affects": [{"phase": "phase2", "item": "市場性", "how": "TAM/SAM/SOMの算出根拠"}]
+    },
+    "regulation": {"summary": "法規制の要約"},
+    "technology": {"summary": "技術動向の要約"},
+    "failures": {"summary": "失敗事例の要約"}
+  },
+
+  "phases": [
+    {
+      "phase": "phase_id",
+      "verdict": "GO | CONDITIONAL_GO | NO_GO | PIVOT",
+      "total_score": 0,
+      "max_score": 0,
+      "analysis": "★必須★ このPhaseでの思考過程の全文。なぜこのスコアになったか、何を考えたか、キルクエスチョンへの回答を含む",
+
+      "scores": [
+        {
+          "name": "項目名",
+          "score": 0,
+          "max": 10,
+          "reasoning": "★必須★ なぜこの点数か。リサーチのどのデータが根拠か",
+          "research_reference": "この点数の根拠となったリサーチデータへの参照",
+          "is_fatal": false
+        }
+      ],
+
+      "kill_questions": {
+        "_comment": "★必須★ そのPhaseのキルクエスチョンに対する具体的回答",
+        "items": [
+          {"question": "キルクエスチョン", "answer": "回答", "concern_level": "none | low | medium | high"}
+        ]
+      },
+
+      "cross_validation": {
+        "_comment": "Phase 3-4のみ。各ペルソナの個別reasoning必須",
+        "method": "weighted_average (VC40/Expert35/DA25)",
+        "vc": {
+          "total": 0,
+          "scores": {"項目名": 0},
+          "reasoning": {
+            "項目名": "★必須★ VCがなぜこの点数をつけたかの思考過程"
+          }
+        },
+        "domain_expert": {
+          "total": 0,
+          "scores": {"項目名": 0},
+          "reasoning": {
+            "項目名": "★必須★ ドメイン専門家がなぜこの点数をつけたかの思考過程"
+          }
+        },
+        "devils_advocate": {
+          "total": 0,
+          "scores": {"項目名": 0},
+          "reasoning": {
+            "項目名": "★必須★ DAがなぜこの点数をつけたかの思考過程"
+          }
+        }
+      }
+    }
+  ],
+
+  "pivot_history": [
+    {
+      "pivot_num": 1,
+      "type": "major | minor",
+      "phase": "トリガーとなったPhase",
+      "root_cause_analysis": ["Why1", "Why2", "Why3", "Why4", "Why5（根本原因）"],
+      "root_cause_summary": "根本原因の1文要約",
+      "change_before": "変更前",
+      "change_after": "変更後",
+      "why_fixes_root_cause": "なぜこの変更が根本原因を解消するか",
+      "score_simulation": {
+        "項目名": {"current": 0, "predicted": 0, "actual": 0, "delta": 0, "rationale": "予測根拠"}
+      },
+      "predicted_total": 0,
+      "actual_total": 0,
+      "prediction_accuracy": "予測と実測の差異とその理由",
+      "quality_checks": {"チェック名": true},
+      "result": "ピボットの結果の要約"
+    }
+  ],
+
+  "rejected_pivots": [
+    {
+      "type": "major | minor",
+      "phase": "Phase",
+      "proposal": "提案内容",
+      "rejection_reason": "却下理由",
+      "five_whys": ["分析がある場合"],
+      "predicted_improvement": 0
+    }
+  ],
+
+  "virtual_hearing": {
+    "_comment": "実施した場合のみ",
+    "personas": [],
+    "common_barriers": [],
+    "unexpected_findings": [],
+    "product_modifications": []
+  },
+
+  "idea_evolution": {
+    "_comment": "アイデアの変遷。初期案から最終形までの各段階と理由",
+    "stages": [
+      {"stage": "初期案", "description": "内容", "reason_for_change": null},
+      {"stage": "ピボット1後", "description": "内容", "reason_for_change": "変更理由"}
+    ]
+  },
+
+  "evaluator_bias": {
+    "_comment": "★必須★ 評価者（AI）の自己バイアス申告",
+    "potential_biases": [
+      "このアイデアに対して甘い/厳しい可能性がある方向とその理由"
+    ]
+  },
+
+  "expansion_map": {"_comment": "拡張マップがある場合"},
+  "design_principles": [],
+  "vision": {},
+  "da_warnings": [],
+  "rescue_scenarios": [],
+  "next_actions": [],
+  "sources": []
+}

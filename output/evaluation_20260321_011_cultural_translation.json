@@ -1,0 +1,72 @@
+{
+  "idea": "多文化チームの文化翻訳AIプラットフォーム",
+  "original_idea": "外国人労働者と日本人マネージャーのコミュニケーションギャップをAIがリアルタイム翻訳。言語だけでなく文化的文脈も翻訳",
+  "final_idea": "Teams/Slack/LINEのプラグインとして文化レイヤーを追加。既存翻訳ツールの上に文化的文脈の補足をリアルタイムで載せる。外国人労働者の離職率低下で効果を定量化",
+  "final_verdict": "SURVIVED",
+  "killed_at": null,
+  "kill_reason": null,
+  "pivot_count": 1,
+  "estimated_success_rate": "20-25%",
+  "protocol_version": "v3",
+  "narrative_score": "UVP9 + Narrative9 + Timing9 = 27/30",
+  "generation_method": "マシンガンモード(20案生成→3秒キル→4案通過→Step3で2案→並行評価)",
+  "phases": [
+    {
+      "phase": "phase1_fit",
+      "verdict": "CONDITIONAL_GO",
+      "total_score": 39,
+      "max_score": 50
+    },
+    {
+      "phase": "phase2_business",
+      "verdict": "GO",
+      "total_score": 50,
+      "max_score": 60
+    },
+    {
+      "phase": "phase3_feasibility_pivoted",
+      "verdict": "GO",
+      "total_score": 64,
+      "max_score": 80,
+      "cross_validation": {
+        "method": "weighted_average",
+        "vc": 66,
+        "expert": 63,
+        "da": 59
+      }
+    },
+    {
+      "phase": "phase4_growth",
+      "verdict": "CONDITIONAL_GO",
+      "total_score": 31,
+      "max_score": 40,
+      "cross_validation": {
+        "method": "weighted_average",
+        "vc": 34,
+        "expert": 31,
+        "da": 29
+      }
+    }
+  ],
+  "pivot_history": [
+    {
+      "pivot_num": 1,
+      "type": "minor",
+      "phase": "phase3",
+      "root_cause_summary": "Google/MSの翻訳標準搭載リスク＋文化翻訳の品質定義不明確",
+      "change_before": "自前プラットフォーム型",
+      "change_after": "Teams/Slackのプラグイン(アドオン)型。既存翻訳の上に文化レイヤーを追加",
+      "result": "競合優位性+1、技術実現性+1、売上予測+1。61→64で通過基準ちょうど到達"
+    }
+  ],
+  "parallel_evaluation": {
+    "partner": "案14(AI遺言・相続自動化)",
+    "partner_result": "Phase 1で38/50。弁護士法72条の構造的問題で没",
+    "cross_pollination": "案14の良い部分(期限がある課題、金融機関チャネル)は案7に取り込み不可"
+  },
+  "sources": [
+    "https://meikoglobal.jp/magazine/challenges-of-accepting-foreign-workers/",
+    "https://www.value-press.com/pressrelease/371335",
+    "https://www.rw-3.com/blog/how-ai-is-revolutionizing-cross-cultural-communication-and-inclusivity"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "idea": "フードサプライチェーンの「見えない廃棄」を消すAIプラットフォーム",
+  "original_idea": "食品メーカー・卸・小売の間で起きている商慣習による大量廃棄をデータで可視化し、サプライチェーン全体の食品ロスを最適化する",
+  "final_idea": "食品メーカー向け食品ロス削減SaaS。SSBJ開示レポート自動生成＋AI廃棄パターン分析＋生産計画最適化提案を月額10万+成果報酬で提供",
+  "final_verdict": "NO_GO",
+  "killed_at": "LIGHT_FS",
+  "kill_reason": "初期市場が狭い（SSBJ対象食品大手が数社〜20社）、大企業向けセールスサイクルが長い（6-12ヶ月）、EY/PwC/ERPベンダーとの競合、SC横断データ統合の実行難易度",
+  "pivot_count": 3,
+  "estimated_success_rate": "8-12%",
+  "protocol_version": "v2",
+  "narrative_score": "22/25",
+  "note": "致命的欠陥（≤4）が一度も出なかった唯一のアイデア。市場タイミング（SSBJ段階拡大）次第で再評価の価値あり",
+  "rescue_scenarios": [
+    "SSBJ義務化の段階拡大（2029年）を待ち、今からデータを蓄積",
+    "中堅食品企業（年商50-300億）から先に攻める",
+    "EU CSRD先行の欧州市場から始める"
+  ],
+  "phases": [
+    {"phase": "cpf_v4", "verdict": "GO", "total_score": 34, "max_score": 40},
+    {"phase": "psf_v4", "verdict": "GO", "total_score": 35, "max_score": 40},
+    {"phase": "lean_canvas_v4", "verdict": "GO", "total_score": 42, "max_score": 50},
+    {
+      "phase": "light_fs_v4",
+      "verdict": "NO_GO",
+      "total_score": 42,
+      "max_score": 60,
+      "cross_validation": {
+        "vc": 45,
+        "domain_expert": 42,
+        "devils_advocate": 38
+      },
+      "final_scores_min": {"市場性": 7, "収益構造": 7, "競合優位性": 6, "法規制": 9, "実行リソース": 6, "ナラティブ力": 7}
+    }
+  ],
+  "sources": [
+    "https://www.spoileralert.com/",
+    "https://www.env.go.jp/press/press_00002.html",
+    "https://sndj-web.jp/news/003583.php",
+    "https://business.nikkei.com/atcl/gen/19/00081/010600733/",
+    "https://www.maff.go.jp/j/shokusan/recycle/syoku_loss/syokansyu/torikumi2023.html",
+    "https://zenbird.media/why-ai-is-going-to-reduce-corporate-food-loss-and-waste/",
+    "https://refed.org/articles/three-ways-ai-is-driving-reductions-in-food-loss-and-waste/"
+  ]
+}

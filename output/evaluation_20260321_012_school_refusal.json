@@ -1,0 +1,46 @@
+{
+  "idea": "不登校の子どもに寄り添うAIメンター＋居場所マッチング",
+  "original_idea": "35万人の不登校児の91%に届いていない支援を、AIで届ける。学習×メンタルケア×居場所を一気通貫で",
+  "final_idea": "保護者フリーミアム(基本無料+月3000円プレミアム)＋自治体成果連動型。AIが個別最適な学び＋居場所をマッチング。出席認定取得を支援",
+  "final_verdict": "NO_GO",
+  "killed_at": "PHASE_3_FEASIBILITY",
+  "kill_reason": "AIが未成年にメンタルケア的対話をする倫理リスク。SOM100億未満でVCのJ-curveに合わない。NIJINが先行。DAの指摘「NPOとして運営すべき事業」が正鵠",
+  "pivot_count": 1,
+  "estimated_success_rate": "12-18%",
+  "protocol_version": "v3",
+  "narrative_score": "UVP9 + Narrative10 + Timing8 = 27/30 (社会的意義は全案最高)",
+  "generation_method": "マシンガンモード第2弾(20案生成→3秒キル→3案通過)",
+  "special_note": "DAが「NPOとして運営すべき事業では？」と指摘。営利スタートアップよりソーシャルベンチャー/NPO+インパクト投資の方が構造的にフィット。ナラティブ10点・社会的意義10点は全12案中最高",
+  "phases": [
+    {
+      "phase": "phase1_fit_pivoted",
+      "verdict": "GO",
+      "total_score": 41,
+      "max_score": 50
+    },
+    {
+      "phase": "phase2_business",
+      "verdict": "GO",
+      "total_score": 48,
+      "max_score": 60
+    },
+    {
+      "phase": "phase3_feasibility",
+      "verdict": "NO_GO",
+      "total_score": 61,
+      "max_score": 80,
+      "cross_validation": {
+        "method": "weighted_average",
+        "vc": 63,
+        "expert": 61,
+        "da": 56
+      }
+    }
+  ],
+  "sources": [
+    "https://kepple.co.jp/articles/n9llulmlg",
+    "https://www.nikkei.com/article/DGXZQOUD088AK0Y5A201C2000000/",
+    "https://megaphone.school-voice-pj.org/2025/11/post-2265/",
+    "https://engoo.com/app/daily-news/article/japanese-schools-use-ai-to-improve-attendance/LanzwF4gEe-ZE-uK-pEKsw"
+  ]
+}

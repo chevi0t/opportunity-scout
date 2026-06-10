@@ -1,0 +1,88 @@
+{
+  "idea": "産業廃材の\"デザイン再利用\"マーケットプレイス",
+  "original_idea": "工場や建設現場で出る端材や廃材を、什器、内装材、アート素材として再流通させる",
+  "final_idea": "建設現場の端材を検品・3D計測・素材特性テストしてデータカタログ化し、店舗内装デザイナー向けにサブスク提供。素材ごとに経年変化予測・強度データ・施工事例を蓄積し、廃材素材のデジタルライブラリとして業界標準を目指す",
+  "final_verdict": "NO_GO",
+  "killed_at": "LIGHT_FS",
+  "kill_reason": "収益構造が根本的に脆弱。重いオペレーションに対して客単価が低すぎ、スケールしても利益が出ない",
+  "pivot_count": 4,
+  "estimated_success_rate": "2-3%",
+  "phases": [
+    {
+      "phase": "cpf_v4",
+      "verdict": "GO",
+      "total_score": 31,
+      "max_score": 40,
+      "scores": [
+        {"name": "顧客セグメント明確性", "score": 8, "max": 10, "is_fatal": false},
+        {"name": "課題の深さ", "score": 7, "max": 10, "is_fatal": false},
+        {"name": "課題の検証可能性", "score": 9, "max": 10, "is_fatal": false},
+        {"name": "市場の存在", "score": 7, "max": 10, "is_fatal": false}
+      ]
+    },
+    {
+      "phase": "psf_v4",
+      "verdict": "GO",
+      "total_score": 28,
+      "max_score": 40,
+      "scores": [
+        {"name": "解決策の的確性", "score": 8, "max": 10, "is_fatal": false},
+        {"name": "10x改善", "score": 6, "max": 10, "is_fatal": false},
+        {"name": "MVP検証可能性", "score": 8, "max": 10, "is_fatal": false},
+        {"name": "支払い意思", "score": 6, "max": 10, "is_fatal": false}
+      ]
+    },
+    {
+      "phase": "lean_canvas_v4",
+      "verdict": "CONDITIONAL_GO",
+      "total_score": 31,
+      "max_score": 50,
+      "scores": [
+        {"name": "課題定義", "score": 7, "max": 10, "is_fatal": false},
+        {"name": "UVP", "score": 7, "max": 10, "is_fatal": false},
+        {"name": "収益モデル", "score": 5, "max": 10, "is_fatal": false},
+        {"name": "圧倒的優位性", "score": 6, "max": 10, "is_fatal": false},
+        {"name": "全体整合性", "score": 6, "max": 10, "is_fatal": false}
+      ]
+    },
+    {
+      "phase": "light_fs",
+      "verdict": "NO_GO",
+      "total_score": 27,
+      "max_score": 50,
+      "scores": [
+        {"name": "市場性", "score": 6, "max": 10, "is_fatal": false},
+        {"name": "収益構造", "score": 4, "max": 10, "is_fatal": false},
+        {"name": "競合優位性", "score": 5, "max": 10, "is_fatal": false},
+        {"name": "法規制リスク", "score": 7, "max": 10, "is_fatal": false},
+        {"name": "実行リソース", "score": 5, "max": 10, "is_fatal": false}
+      ]
+    }
+  ],
+  "pivot_history": [
+    {
+      "pivot_num": 1,
+      "from": "産業廃材全般のマーケットプレイス",
+      "to": "建設現場木材端材 × 店舗内装デザイナー特化",
+      "reason": "顧客セグメントが曖昧"
+    },
+    {
+      "pivot_num": 2,
+      "from": "端材マッチングプラットフォーム",
+      "to": "CAD統合型素材検索プラットフォーム",
+      "reason": "10x改善が不足"
+    },
+    {
+      "pivot_num": 3,
+      "from": "CAD統合プラットフォーム",
+      "to": "LINE+Notionで検品済み廃材サブスク",
+      "reason": "MVP検証可能性が低い"
+    },
+    {
+      "pivot_num": 4,
+      "from": "シンプルサブスク",
+      "to": "廃材素材デジタルライブラリ+サブスク",
+      "reason": "圧倒的優位性（モート）がゼロ"
+    }
+  ]
+}
